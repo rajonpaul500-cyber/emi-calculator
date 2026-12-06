@@ -38,7 +38,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -90,10 +109,33 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>Devine, Robinson, Miller &amp; Hamwi Ideal Body Weight Formulas</h2>
+      <p>Clinical ideal body weight (IBW) equations were originally created by physicians and pharmacists to estimate lean body mass for medication dosing and healthy weight screening based on height above 5 feet (60 inches). Because each formula uses slightly different baseline intercepts and per-inch increments, viewing all four alongside the <strong>WHO healthy BMI range (18.5 – 24.9)</strong> gives a realistic target window rather than a single rigid number.</p>
+      <div class="formula-box">
+        <strong>Devine (1974):</strong> Men = 50.0 kg + 2.3 kg/in over 5&apos; &nbsp;|&nbsp; Women = 45.5 kg + 2.3 kg/in over 5&apos;<br>
+        <strong>Robinson (1983):</strong> Men = 52.0 kg + 1.9 kg/in over 5&apos; &nbsp;|&nbsp; Women = 49.0 kg + 1.7 kg/in over 5&apos;<br>
+        <strong>Miller (1983):</strong> Men = 56.2 kg + 1.41 kg/in over 5&apos; &nbsp;|&nbsp; Women = 53.1 kg + 1.36 kg/in over 5&apos;<br>
+        <strong>Hamwi (1964):</strong> Men = 48.0 kg + 2.7 kg/in over 5&apos; &nbsp;|&nbsp; Women = 45.5 kg + 2.2 kg/in over 5&apos;
+      </div>
+      <h3>Worked Example for a 5&apos;9&quot; (175 cm) Adult Male</h3>
+      <ul>
+        <li><strong>Inches over 5 feet:</strong> 9 inches.</li>
+        <li><strong>Devine Formula:</strong> 50.0 + (2.3 &times; 9) = <strong>70.7 kg (155.9 lbs)</strong>.</li>
+        <li><strong>Robinson Formula:</strong> 52.0 + (1.9 &times; 9) = <strong>69.1 kg (152.3 lbs)</strong>.</li>
+        <li><strong>Healthy BMI Window (18.5–24.9):</strong> <strong>56.7 kg to 76.3 kg</strong> (125 – 168 lbs).</li>
+      </ul>
+      <p>Remember that height-only equations cannot distinguish muscle mass from body fat—muscular athletes frequently weigh above IBW while carrying very low body fat. Pair this result with our <a href="body-fat-calculator.html">Body Fat Calculator</a> and read <a href="blog-bmi-vs-body-fat-guide.html">BMI vs. Body Fat Percentage Explained</a>.</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">Why do Devine, Robinson, Miller, and Hamwi give slightly different weights?<span class="arrow">&#9654;</span></div><div class="faq-a">Each formula was calibrated on different clinical datasets between 1964 and 1983. Viewing all four together gives a realistic target band rather than a rigid single figure.</div></div>
       <div class="faq-item"><div class="faq-q">Does ideal weight account for muscle frame?<span class="arrow">&#9654;</span></div><div class="faq-a">Standard IBW formulas only take height and sex as inputs. Athletes with higher lean mass naturally sit near or above the upper end of the range.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">Which ideal weight formula is most widely used by doctors?<span class="arrow">&#9654;</span></div><div class="faq-a">The Devine formula (1974) remains the most common clinical standard for pharmacology dosing, while Robinson and Miller often align slightly closer to modern population averages for taller or shorter adults.</div></div>
+      <div class="faq-item"><div class="faq-q">How does body frame size affect my ideal weight?<span class="arrow">&#9654;</span></div><div class="faq-a">Individuals with a larger bone structure or broader shoulders naturally sit roughly 5%–10% higher than formula midpoints, while smaller frames sit 5%–10% lower—all comfortably within the healthy BMI spectrum.</div></div>
     </div>
 
     
@@ -101,6 +143,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="bmi-calculator.html"><span class="related-icon">⚖️</span><span>BMI Calculator</span></a><a class="related-card" href="body-fat-calculator.html"><span class="related-icon">📏</span><span>Body Fat Calculator</span></a><a class="related-card" href="calorie-calculator.html"><span class="related-icon">🔥</span><span>Calorie &amp; TDEE Calculator</span></a>
+      <a class="related-card" href="blog-bmi-vs-body-fat-guide.html"><span class="related-icon">&#128214;</span><span>BMI vs Body Fat Guide</span></a><a class="related-card" href="bmr-calculator.html"><span class="related-icon">&#128293;</span><span>BMR Calculator</span></a>
       </div>
     </div>
   </main>
@@ -111,41 +154,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>

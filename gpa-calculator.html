@@ -39,7 +39,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -99,10 +118,32 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>4.0 University GPA Formula, Cumulative CGPA &amp; 5.0 Board Scale</h2>
+      <p>Grade Point Average (GPA) converts letter grades into standardized numerical quality points weighted by each course&apos;s credit hours. Because a 4-credit lab science course carries twice the weight of a 2-credit elective, earning an A in high-credit core classes boosts your cumulative GPA far faster than acing low-credit seminars.</p>
+      <div class="formula-box">
+        <strong>Semester GPA = &Sigma;(Grade Points<sub>i</sub> &times; Credits<sub>i</sub>) &divide; &Sigma;Credits<sub>i</sub></strong><br>
+        <strong>Cumulative CGPA = (Prior GPA &times; Prior Credits + New Quality Points) &divide; Total Credits</strong>
+      </div>
+      <h3>Worked Semester GPA Example (4.0 Scale)</h3>
+      <ul>
+        <li><strong>Calculus I (4 credits, A = 4.0):</strong> 4 &times; 4.0 = <strong>16.0 quality points</strong>.</li>
+        <li><strong>Physics (4 credits, B+ = 3.3):</strong> 4 &times; 3.3 = <strong>13.2 quality points</strong>.</li>
+        <li><strong>English Composition (3 credits, A&minus; = 3.7):</strong> 3 &times; 3.7 = <strong>11.1 quality points</strong>.</li>
+        <li><strong>History Seminar (3 credits, B = 3.0):</strong> 3 &times; 3.0 = <strong>9.0 quality points</strong>.</li>
+        <li><strong>Result:</strong> 49.3 total quality points &divide; 14 total credits = <strong>3.52 Semester GPA</strong> (Dean&apos;s List standing at most universities).</li>
+      </ul>
+      <p>Preparing for Bangladesh HSC Board Exams (GPA 5.00 scale with 4th-subject bonus)? Use our dedicated <a href="hsc-guide-all-android-app.html">HSC All Guide 2027 &amp; HSC GPA 5.00 Calculator</a>, or solve required final exam scores with our <a href="grade-calculator.html">Weighted Grade Calculator</a>.</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">What grade values are used on the 4.0 scale?<span class="arrow">&#9654;</span></div><div class="faq-a">A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7, C+ = 2.3, C = 2.0, C- = 1.7, D+ = 1.3, D = 1.0, F = 0.0.</div></div>
       <div class="faq-item"><div class="faq-q">How do I raise my cumulative GPA fastest?<span class="arrow">&#9654;</span></div><div class="faq-a">Earning A grades in higher-credit core courses raises cumulative quality points faster when total prior credits are still moderate.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">Do Pass/Fail or Withdrawn (W) courses affect my GPA?<span class="arrow">&#9654;</span></div><div class="faq-a">At most universities, Passing (P) and Withdrawn (W) grades do not factor into GPA calculations, though Failing (F or NP) grades may count as 0.0 depending on institutional policy.</div></div>
+      <div class="faq-item"><div class="faq-q">What is the difference between weighted and unweighted high school GPA?<span class="arrow">&#9654;</span></div><div class="faq-a">Unweighted GPA caps every course at 4.0 regardless of difficulty. Weighted GPA awards up to 4.5 for Honors classes and 5.0 for AP or IB classes to recognize advanced academic rigor.</div></div>
     </div>
 
     
@@ -110,6 +151,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="grade-calculator.html"><span class="related-icon">📝</span><span>Weighted Grade Calculator</span></a><a class="related-card" href="percentage-calculator.html"><span class="related-icon">%</span><span>Percentage Calculator</span></a><a class="related-card" href="average-return-calculator.html"><span class="related-icon">📊</span><span>Average Calculator</span></a>
+      <a class="related-card" href="hsc-guide-all-android-app.html"><span class="related-icon">&#128218;</span><span>HSC All Guide 2027 App</span></a><a class="related-card" href="standard-deviation-calculator.html"><span class="related-icon">&#128202;</span><span>Standard Deviation</span></a>
       </div>
     </div>
   </main>
@@ -120,41 +162,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>

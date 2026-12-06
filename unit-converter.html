@@ -38,7 +38,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -104,9 +123,31 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>Metric (SI) vs. Imperial Conversion Guide &amp; Formulas</h2>
+      <p>Accurate unit conversion is essential for engineering blueprints, international cooking recipes, academic science labs, shipping logistics, and travel planning. Most of the world relies on the <strong>International System of Units (SI / Metric)</strong>, which scales cleanly in powers of 10, while the United States and certain aviation or construction standards continue to use <strong>Imperial / US Customary units</strong>.</p>
+      <div class="formula-box">
+        <strong>Core Exact Conversion Identities:</strong><br>
+        1 inch = 2.54 cm (exact) &bull; 1 mile = 1.609344 km &bull; 1 lb = 0.45359237 kg<br>
+        &deg;F = (&deg;C &times; 9/5) + 32 &bull; &deg;C = (&deg;F &minus; 32) &times; 5/9 &bull; K = &deg;C + 273.15
+      </div>
+      <h3>Worked Conversion Examples</h3>
+      <ul>
+        <li><strong>Length:</strong> Converting a 6-foot-tall doorway (72 inches) to centimeters: <code>72 &times; 2.54 = 182.88 cm</code> (1.8288 meters).</li>
+        <li><strong>Weight &amp; Mass:</strong> Converting a 50 lb airline luggage limit to kilograms: <code>50 &times; 0.453592 = 22.68 kg</code>.</li>
+        <li><strong>Temperature:</strong> Converting human body temperature 98.6 &deg;F to Celsius: <code>(98.6 &minus; 32) &times; 5/9 = 37.0 &deg;C</code>.</li>
+        <li><strong>Data Storage:</strong> In binary computing (IEC), 1 GiB = 1,024 MiB, whereas drive manufacturers often advertise decimal GB where 1 GB = 1,000 MB—explaining why a 1 TB drive displays ~931 GB in operating systems.</li>
+      </ul>
+      <p>To avoid rounding drift in multi-step engineering or physics calculations, always keep full precision during intermediate steps and round only your final reported measurement.</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">How accurate are the metric-to-imperial factors?<span class="arrow">&#9654;</span></div><div class="faq-a">Exact international standards are used: 1 inch = 2.54 cm, 1 foot = 0.3048 m, 1 mile = 1,609.344 m, and 1 pound = 0.45359237 kg.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">Why is 1 inch equal to exactly 2.54 centimeters?<span class="arrow">&#9654;</span></div><div class="faq-a">In 1959, the United States, United Kingdom, Canada, Australia, New Zealand, and South Africa signed the International Yard and Pound Agreement defining the international yard as exactly 0.9144 meters, making 1 inch exactly 2.54 cm.</div></div>
+      <div class="faq-item"><div class="faq-q">What is the difference between a US gallon and an Imperial (UK) gallon?<span class="arrow">&#9654;</span></div><div class="faq-a">A US liquid gallon equals 3.78541 liters, whereas an Imperial gallon equals 4.54609 liters—about 20% larger. Always check which standard applies when comparing fuel economy (MPG).</div></div>
     </div>
 
     
@@ -114,6 +155,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="scientific-notation-calculator.html"><span class="related-icon">🔬</span><span>Scientific Notation</span></a><a class="related-card" href="pace-calculator.html"><span class="related-icon">🏃</span><span>Running Pace Calculator</span></a><a class="related-card" href="bmi-calculator.html"><span class="related-icon">⚖️</span><span>BMI Calculator</span></a>
+      <a class="related-card" href="half-life-calculator.html"><span class="related-icon">&#9762;&#65039;</span><span>Half-Life Calculator</span></a><a class="related-card" href="triangle-calculator.html"><span class="related-icon">&#128208;</span><span>Triangle Calculator</span></a>
       </div>
     </div>
   </main>
@@ -124,41 +166,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>

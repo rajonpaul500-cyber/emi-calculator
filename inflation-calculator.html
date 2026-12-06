@@ -38,7 +38,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -94,9 +113,29 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>Understanding Purchasing Power, CPI &amp; Real Return Formulas</h2>
+      <p>Inflation steadily erodes the purchasing power of cash held in low-interest accounts. Even a seemingly mild <strong>3% annual inflation rate</strong> cuts the real buying power of $100,000 in half in roughly <strong>24 years</strong> (using the Rule of 72: <code>72 &divide; 3 = 24</code>). Planning long-term retirement budgets, college tuition funds, or fixed-income investments without modeling inflation leads to severe shortfalls.</p>
+      <div class="formula-box">
+        <strong>Future Equivalent Cost = Today&apos;s Cost &times; (1 + i)<sup>n</sup></strong><br>
+        <strong>Future Purchasing Power = Cash Amount &divide; (1 + i)<sup>n</sup></strong><br>
+        <strong>Real Rate of Return = [ (1 + Nominal Return) &divide; (1 + Inflation) ] &minus; 1</strong>
+      </div>
+      <h3>Worked Long-Term Inflation Example</h3>
+      <ul>
+        <li><strong>Lifestyle Cost Projection:</strong> If your household spends <strong>$5,000/month</strong> today ($60,000/year) and inflation averages <strong>3.5%</strong> annually for 20 years, you will need <code>$60,000 &times; (1.035)<sup>20</sup> = $119,387/year</code> ($9,949/month) just to maintain the exact same standard of living.</li>
+        <li><strong>Real vs. Nominal Investment Return:</strong> Earning 7% in a balanced portfolio during 3% inflation delivers an exact real return of <code>(1.07 / 1.03) &minus; 1 = 3.88%</code>—not 7%.</li>
+      </ul>
+      <p>To outpace inflation over decades, combine disciplined compounding with diversified assets—read our <a href="blog-compound-interest-wealth-guide.html">Compound Interest &amp; Rule of 72 Guide</a> or test fixed-income yields in our <a href="bond-calculator.html">Bond Calculator</a>.</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">What is the historical average US inflation rate?<span class="arrow">&#9654;</span></div><div class="faq-a">Over the past century, US Consumer Price Index (CPI) inflation has averaged roughly 3.0% to 3.3% per year.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">What historical inflation rate should I use for retirement planning?<span class="arrow">&#9654;</span></div><div class="faq-a">US Consumer Price Index (CPI) inflation has averaged roughly 3.0% to 3.3% over the past century. Many financial planners stress-test retirement plans using 3.0% as a baseline and 4.0% as a conservative buffer for healthcare and housing costs.</div></div>
+      <div class="faq-item"><div class="faq-q">What is the difference between headline CPI and core inflation?<span class="arrow">&#9654;</span></div><div class="faq-a">Headline CPI measures price changes across a full basket of consumer goods including food and energy, while core inflation strips out volatile food and energy prices to show underlying economic price trends.</div></div>
     </div>
 
     
@@ -104,6 +143,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="compound-interest-calculator.html"><span class="related-icon">📈</span><span>Compound Interest</span></a><a class="related-card" href="retirement-calculator.html"><span class="related-icon">🏖️</span><span>Retirement Calculator</span></a><a class="related-card" href="future-value-calculator.html"><span class="related-icon">🔮</span><span>Future Value Calculator</span></a>
+      <a class="related-card" href="bond-calculator.html"><span class="related-icon">&#128220;</span><span>Bond Calculator</span></a><a class="related-card" href="blog-compound-interest-wealth-guide.html"><span class="related-icon">&#128214;</span><span>Compound Interest Guide</span></a>
       </div>
     </div>
   </main>
@@ -114,41 +154,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>

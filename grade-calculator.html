@@ -38,7 +38,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -87,9 +106,30 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>Weighted Course Grade Formula &amp; Final Exam Target Math</h2>
+      <p>Most high school, college, and university syllabi assign different weights to homework, quizzes, lab reports, midterms, and the final exam. A weighted average ensures that a 30% final exam influences your course grade far more than a 5% weekly quiz.</p>
+      <div class="formula-box">
+        <strong>Current Weighted Average = &Sigma;(Score<sub>i</sub> &times; Weight<sub>i</sub>) &divide; &Sigma;Weight<sub>i</sub></strong><br>
+        <strong>Required Final Exam Score = [ Target Grade &minus; Current Grade &times; (1 &minus; w<sub>final</sub>) ] &divide; w<sub>final</sub></strong>
+      </div>
+      <h3>Worked Final Exam Example</h3>
+      <p>Suppose your current weighted average across 75% of the semester (homework, quizzes, and two midterms) is <strong>86%</strong>, and your final exam is worth <strong>25%</strong> (<code>w = 0.25</code>). You want to finish with an <strong>A&minus; (90%)</strong>:</p>
+      <ul>
+        <li><strong>Points Already Earned:</strong> 86 &times; 0.75 = <strong>64.50 points</strong> out of 75.</li>
+        <li><strong>Points Needed on Final:</strong> 90 &minus; 64.50 = <strong>25.50 points</strong> out of 25.</li>
+        <li><strong>Required Score on Final Exam:</strong> 25.50 &divide; 0.25 = <strong>102%</strong> (meaning you would need extra credit to reach 90%, whereas a solid <strong>72%</strong> on the final secures an 82.5% B).</li>
+      </ul>
+      <p>Planning your semester GPA or preparing for Bangladesh HSC exams? Pair this tool with our <a href="gpa-calculator.html">GPA Calculator</a> and explore the <a href="hsc-guide-all-android-app.html">HSC All Guide 2027 App</a> for subject-by-subject study notes.</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">What if the final exam needed score is over 100%?<span class="arrow">&#9654;</span></div><div class="faq-a">A required score above 100% indicates the target grade is mathematically unreachable without extra credit—adjust your target slightly to see what grade is realistic.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">What if my completed assignment weights don&apos;t add up to 100% yet?<span class="arrow">&#9654;</span></div><div class="faq-a">The calculator automatically normalizes your current average over the completed weight percentage (for example, 65% completed so far) and treats the remaining percentage (35%) as your upcoming final exam or remaining coursework.</div></div>
+      <div class="faq-item"><div class="faq-q">How do percentage grades map to standard US letter grades?<span class="arrow">&#9654;</span></div><div class="faq-a">While syllabi vary by school, a common scale maps 93–100% to A, 90–92.9% to A&minus;, 87–89.9% to B+, 83–86.9% to B, 80–82.9% to B&minus;, 70–79.9% to C range, and below 60% to F.</div></div>
     </div>
 
     
@@ -97,6 +137,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="gpa-calculator.html"><span class="related-icon">🎓</span><span>GPA Calculator</span></a><a class="related-card" href="percentage-calculator.html"><span class="related-icon">%</span><span>Percentage Calculator</span></a><a class="related-card" href="rounding-calculator.html"><span class="related-icon">±</span><span>Rounding Calculator</span></a>
+      <a class="related-card" href="hsc-guide-all-android-app.html"><span class="related-icon">&#128218;</span><span>HSC All Guide 2027 App</span></a><a class="related-card" href="standard-deviation-calculator.html"><span class="related-icon">&#128202;</span><span>Standard Deviation</span></a>
       </div>
     </div>
   </main>
@@ -107,41 +148,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>

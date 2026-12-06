@@ -38,7 +38,26 @@
 </head>
 <body>
 
-<div id="siteHeader"></div>
+<div id="siteHeader">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" class="brand-logo" alt="EMI Master logo" width="32" height="32">
+        <span>EMI Master</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" data-nav="index.html">Home</a></li>
+          <li><a href="mortgage-calculator.html" data-nav="mortgage-calculator.html">Mortgage</a></li>
+          <li><a href="emi-calculator.html" data-nav="emi-calculator.html">Loans</a></li>
+          <li><a href="bmi-calculator.html" data-nav="bmi-calculator.html">Health</a></li>
+          <li><a href="scientific-calculator.html" data-nav="scientific-calculator.html">Math</a></li>
+          <li><a href="blog.html" data-nav="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <div class="layout">
   <div id="siteSidebar"></div>
@@ -93,9 +112,31 @@
     </div>
 
     
+    
+    <div class="content-section" id="seo-deep-guide">
+      <h2>Triangle Geometry Formulas: Law of Cosines, Law of Sines &amp; Heron&apos;s Area</h2>
+      <p>Every planar triangle satisfies two foundational rules: the three interior angles always sum to <strong>180&deg; (&pi; radians)</strong>, and by the <strong>Triangle Inequality Theorem</strong>, the sum of any two side lengths must strictly exceed the third side (<code>a + b &gt; c</code>). Using three known values—including at least one side—you can uniquely solve the remaining sides, angles, perimeter, altitude, and area.</p>
+      <div class="formula-box">
+        <strong>Law of Cosines:</strong> c&sup2; = a&sup2; + b&sup2; &minus; 2ab&middot;cos(C)<br>
+        <strong>Law of Sines:</strong> a / sin(A) = b / sin(B) = c / sin(C)<br>
+        <strong>Heron&apos;s Area Formula:</strong> s = (a + b + c) / 2 &nbsp;|&nbsp; Area = &radic;[ s(s&minus;a)(s&minus;b)(s&minus;c) ]
+      </div>
+      <h3>Worked Example: Solving a 3–4–5 Right Triangle (SSS)</h3>
+      <ul>
+        <li><strong>Semi-perimeter (s):</strong> (3 + 4 + 5) &divide; 2 = <strong>6</strong>.</li>
+        <li><strong>Area via Heron&apos;s Formula:</strong> &radic;[6 &times; (6&minus;3) &times; (6&minus;4) &times; (6&minus;5)] = &radic;(6 &times; 3 &times; 2 &times; 1) = &radic;36 = <strong>6 square units</strong>.</li>
+        <li><strong>Largest Angle C:</strong> cos(C) = (3&sup2; + 4&sup2; &minus; 5&sup2;) &divide; (2 &times; 3 &times; 4) = 0 &rarr; <strong>C = 90&deg;</strong>, confirming a right triangle.</li>
+      </ul>
+      <h3>Triangle Classifications at a Glance</h3>
+      <p>By side length, triangles are <strong>equilateral</strong> (all three sides equal, all angles 60&deg;), <strong>isosceles</strong> (two equal sides), or <strong>scalene</strong> (all sides different). By angles, they are <strong>acute</strong> (all angles &lt; 90&deg;), <strong>right</strong> (one 90&deg; angle), or <strong>obtuse</strong> (one angle &gt; 90&deg;).</p>
+    </div>
+
     <div class="content-section">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq-item"><div class="faq-q">What makes three side lengths an invalid triangle?<span class="arrow">&#9654;</span></div><div class="faq-a">Under the Triangle Inequality Theorem, the sum of the two shortest sides must be strictly greater than the longest side.</div></div>
+    
+      <div class="faq-item"><div class="faq-q">Why does an invalid triangle show an error?<span class="arrow">&#9654;</span></div><div class="faq-a">If one side is longer than or equal to the sum of the other two sides (for example, sides 2, 3, and 6), the endpoints cannot meet to form a closed triangle. This violates the Triangle Inequality Theorem.</div></div>
+      <div class="faq-item"><div class="faq-q">Can you solve a triangle if you only know its three angles (AAA)?<span class="arrow">&#9654;</span></div><div class="faq-a">No. Knowing only the three angles defines the triangle&apos;s shape (similar triangles) but not its scale—you need at least one known side length to determine exact dimensions and area.</div></div>
     </div>
 
     
@@ -103,6 +144,7 @@
       <h2>Related calculators</h2>
       <div class="related-grid">
         <a class="related-card" href="root-calculator.html"><span class="related-icon">√</span><span>Root Calculator</span></a><a class="related-card" href="quadratic-formula-calculator.html"><span class="related-icon">🧮</span><span>Quadratic Solver</span></a><a class="related-card" href="scientific-calculator.html"><span class="related-icon">📐</span><span>Scientific Calculator</span></a>
+      <a class="related-card" href="matrix-calculator.html"><span class="related-icon">&#128290;</span><span>Matrix Calculator</span></a><a class="related-card" href="standard-deviation-calculator.html"><span class="related-icon">&#128202;</span><span>Standard Deviation</span></a>
       </div>
     </div>
   </main>
@@ -113,41 +155,43 @@
     <div class="footer-inner">
       <div class="footer-col">
         <h4>EMI Master</h4>
-        <p>Free, instant, and private online calculators for finance, health, math, and everyday planning. Your inputs never leave your browser.</p>
-        <p><a href="sitemap.html"><strong>&rarr; All 89 Calculators (Directory)</strong></a></p>
+        <p>Free, instant, and private online calculators for EMI, loans, mortgages, investments, health, math, and everyday planning. Your inputs never leave your device.</p>
+        <p><a href="sitemap.html"><strong>&rarr; All 89+ Calculators (Directory)</strong></a></p>
       </div>
       <div class="footer-col">
         <h4>Popular Calculators</h4>
         <ul>
-          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
           <li><a href="bmi-calculator.html">BMI Calculator</a></li>
           <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
           <li><a href="age-calculator.html">Age Calculator</a></li>
-          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
-          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Health &amp; Everyday</h4>
-        <ul>
-          <li><a href="bmr-calculator.html">BMR Calculator</a></li>
-          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
-          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
           <li><a href="salary-calculator.html">Salary Calculator</a></li>
-          <li><a href="date-calculator.html">Date Calculator</a></li>
-          <li><a href="unit-converter.html">Unit Converter</a></li>
-          <li><a href="password-generator.html">Password Generator</a></li>
+          <li><a href="rent-vs-buy.html">Rent vs Buy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides &amp; Info</h4>
+        <h4>Guides &amp; Official Apps</h4>
         <ul>
-          <li><a href="blog.html"><strong>Guides &amp; Blog</strong></a></li>
-          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest</a></li>
+          <li><a href="emi-calculator-mortgage-android-app.html"><strong>EMI Calculator &amp; Mortgage App</strong></a></li>
+          <li><a href="hsc-guide-all-android-app.html"><strong>HSC Guide All (এইচএসসি গাইড) App</strong></a></li>
+          <li><a href="blog.html">All Financial &amp; Health Guides</a></li>
+          <li><a href="blog-how-to-reduce-home-loan-interest.html">Save Loan Interest 30%+</a></li>
           <li><a href="blog-compound-interest-wealth-guide.html">Compound Interest Guide</a></li>
-          <li><a href="blog-bmi-vs-body-fat-guide.html">BMI vs Body Fat</a></li>
+          <li><a href="blog-rent-vs-buy-guide.html">Rent vs Buy Guide</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Math &amp; Everyday</h4>
+        <ul>
+          <li><a href="scientific-calculator.html">Scientific Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          <li><a href="unit-converter.html">Unit Converter</a></li>
+          <li><a href="gpa-calculator.html">GPA Calculator</a></li>
+          <li><a href="date-calculator.html">Date Calculator</a></li>
+          <li><a href="password-generator.html">Password Generator</a></li>
           <li><a href="sitemap.html"><strong>Complete HTML Sitemap</strong></a></li>
         </ul>
       </div>
